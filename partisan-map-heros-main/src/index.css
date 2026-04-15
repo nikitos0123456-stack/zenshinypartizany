@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 20% 96%;
+    --foreground: 210 10% 18%;
+
+    --card: 40 25% 94%;
+    --card-foreground: 210 10% 18%;
+
+    --popover: 40 20% 97%;
+    --popover-foreground: 210 10% 18%;
+
+    --primary: 155 30% 22%;
+    --primary-foreground: 40 20% 96%;
+
+    --secondary: 38 25% 88%;
+    --secondary-foreground: 210 10% 18%;
+
+    --muted: 40 15% 90%;
+    --muted-foreground: 210 8% 45%;
+
+    --accent: 38 55% 48%;
+    --accent-foreground: 40 20% 96%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 38 18% 82%;
+    --input: 38 18% 82%;
+    --ring: 155 30% 22%;
+
+    --radius: 0.5rem;
+
+    --graphite: 210 10% 25%;
+    --bronze: 38 55% 48%;
+    --bronze-light: 38 45% 65%;
+    --forest: 155 30% 22%;
+    --forest-light: 155 20% 35%;
+    --cream: 40 30% 95%;
+    --cream-dark: 40 20% 88%;
+
+    --sidebar-background: 155 30% 12%;
+    --sidebar-foreground: 40 20% 90%;
+    --sidebar-primary: 38 55% 48%;
+    --sidebar-primary-foreground: 40 20% 96%;
+    --sidebar-accent: 155 25% 18%;
+    --sidebar-accent-foreground: 40 20% 90%;
+    --sidebar-border: 155 20% 20%;
+    --sidebar-ring: 38 55% 48%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cormorant Garamond', serif;
+  }
+}
+
+@layer utilities {
+  .font-heading {
+    font-family: 'Cormorant Garamond', serif;
+  }
+  .font-body {
+    font-family: 'Inter', sans-serif;
+  }
+  .text-bronze {
+    color: hsl(var(--bronze));
+  }
+  .bg-bronze {
+    background-color: hsl(var(--bronze));
+  }
+  .text-forest {
+    color: hsl(var(--forest));
+  }
+  .bg-forest {
+    background-color: hsl(var(--forest));
+  }
+  .bg-cream {
+    background-color: hsl(var(--cream));
+  }
+  .bg-cream-dark {
+    background-color: hsl(var(--cream-dark));
+  }
+  .text-graphite {
+    color: hsl(var(--graphite));
+  }
+  .bg-graphite {
+    background-color: hsl(var(--graphite));
+  }
+  .border-bronze {
+    border-color: hsl(var(--bronze));
+  }
+  .bronze-gradient {
+    background: linear-gradient(135deg, hsl(38 55% 48%), hsl(38 45% 58%));
+  }
+  .forest-gradient {
+    background: linear-gradient(135deg, hsl(155 30% 18%), hsl(155 20% 30%));
+  }
+}
